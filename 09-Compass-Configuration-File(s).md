@@ -54,7 +54,7 @@ output_style = :nested
 ...
       }, // scripts
       sass: {
-        files: ['dev/sass/*.scss'],
+        files: ['dev/sass/*/*.scss'],
         tasks: ['compass:dev']
       }, // sass
  ...
