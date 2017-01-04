@@ -1,1 +1,26 @@
-Welcome to the underscores-boilerplate wiki!
+# Underscores-Boilerplate-1.0
+> This is an outline for the creation of a Wordpress theme based on the Underscores starter theme with a Grunt and Compass development workflow utilizing SASS to extend CSS and Susy to implement a responsive framework.  
+
+There is a variety of  workflow tools available to build a web-design workflow.  The process laid out in this document is based on Grunt and Compass as they had the most accessible and user friendly tutorials (links available where applicable) available to the author based on preference. Heavily influenced by [Lynda.com](https://www.lynda.com/), specifically **[WordPress: Developing with Sass and Grunt.js](https://www.lynda.com/Grunt-js-tutorials/WordPress-Developing-Sass-Grunt-js/372540-2.html)** and **[Responsive CSS with Sass and Compass](https://www.lynda.com/CSS-tutorials/Responsive-CSS-Sass-Compass/140777-2.html)**, Underscores-Boilerplate-1.0 isn't intended to re-invent anything.  Rather it serves as a repository of the _whats_, _whens_, and _whys_ worked through while authoring a re-usable template for developing a WordPress theme in a local environment.  Hopefully these notes will help others looking to try out something similar.
+
+A working knowledge of WordPress, HTML and CSS is assumed, as well as an ability to traverse the file structures of WordPress themes and your computer.  Also recommended is some familiarity with PHP and JavaScript as well as your machine's terminal command console.  Comfort with using Git and/or GitHub and GitHub Desktop is definitely an asset, as well as the ability to set up a local server environment using WAMP, MAMP or XAMPP.  None of this is possible without a code editor, prefferably one you are very famililar with - Atom, Brackets, and Sublime are all highly recommended.
+
+The development of the Underscores-Boilerplate can be divided into the following steps, each of which has its own dedicated page:
+
+1. WordPress  
+2. Underscores  
+3. Working with the Command Line  
+4. Git and GitHub  
+5. The Tools
+  * Node.js
+  * Ruby
+  * Compass 
+  * Grunt 
+6. Creating package.json  
+7. Creating grunt.js  
+8. Automation  
+9. Compass Configuration File(s)  
+10. Setup Susy  
+
+Each page starts with the steps used during development. Revisions will either be crossed out and re-written or noted further down the page. As with any wiki, this is a living document and as such: nothing is final, everything is worth questioning, and the information contained in this document will never cease to change but always be as helpful as possible.
+
