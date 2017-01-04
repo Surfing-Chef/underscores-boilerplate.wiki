@@ -19,7 +19,7 @@ require 'susy'
 @import 'susyone';
 ```
 
-- And then modifiy the style.scss to import *_imports.scss*, adding new a new section to the table of contents as well:
+- Allow the core modules of Compass - CSS3, Typography and Functions - to be imported and used in a project.  The option to  import specific parts of the modules is also available. Find more details about the Compass Core Framework [here](http://compass-style.org/reference/compass/).  Modifiy the style.scss to import *_imports.scss*, adding new a new section to the table of contents as well:
 ```css
 /*--------------------------------------------------------------
 >>> TABLE OF CONTENTS:
@@ -50,6 +50,6 @@ require 'susy'
 @import "imports";
 @import "variables-site/variables-site";
 @import "mixins/mixins-master";
-```
+``` 
 
-This allows the the core modules of compass - CSS3, Typography and Functions - to be imported and used in a project.  The option to  import specific parts of the modules is also available. Find more details about the Compass Core Framework [here](http://compass-style.org/reference/compass/). 
+- Create a partial called *__suzy.scss_* in the *_sass/layout_* folder.  This is where the SCSS will set up the responsive framework for the site.
