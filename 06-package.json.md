@@ -1,6 +1,6 @@
 ### package.json
 
-_[info link](https://docs.npmjs.com/getting-started/using-a-package.json)_
+**[Info: Using a package.json](https://docs.npmjs.com/getting-started/using-a-package.json)**
 
 - Create a *_package.json_* using the command line, in the theme's root directory:
 ```console
