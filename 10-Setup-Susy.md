@@ -51,5 +51,3 @@ require 'susy'
 @import "variables-site/variables-site";
 @import "mixins/mixins-master";
 ``` 
-
-- Create a partial called *_suzy.scss* in the *sass/layout* folder.  This is where the SCSS will set up the responsive framework for the site.
