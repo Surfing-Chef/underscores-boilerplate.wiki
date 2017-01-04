@@ -22,7 +22,7 @@ The development of the Underscores-Boilerplate can be divided into the following
 9. Compass Configuration File(s)  
 10. Setup Susy  
 
-Each page starts with the steps used during development. Revisions will either be crossed out and re-written or noted further down the page. As with any wiki, this is a living document. As such: nothing is final, everything is worth questioning, and the information contained in this document will never cease to change but always be as helpful as possible.
+Each page starts with the steps used during development. Revisions will either be crossed out and re-written or noted further down the page. As with any wiki, this is a living document and as such: nothing is final, everything is worth questioning, and the information contained in this document will never cease to change but always be as helpful as possible.
 
 ### Wordpress
 - Create underscores-dev folder and install fresh copy of Wordpress.
