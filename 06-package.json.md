@@ -16,4 +16,26 @@ theme\root\directory> npm install --save-dev grunt
 
 - Note errors and warnings while installing each plugin and its dependencies, and update appropriately to ensure proper execution at project runtime.  This install process will create a new folder called **node_modules** containing necessary package files for the all plugins' dependencies. The nice thing about installing the plugins this way is that *_npm_* will write code to the *_package.json_* file rather than having to manually input code.  
 
+- When cloning, moving, or sharing the theme development folder, be sure to install the packages in the package.json file.  As suggested above, note errors and warnings while installing each plugin and its dependencies, and update appropriately:
+
+```console
+>grunt
+grunt-cli: The grunt command line interface (v1.2.0)
+
+Fatal error: Unable to find local grunt.
+
+If you're seeing this message, grunt hasn't been installed locally to
+your project. For more information about installing and configuring grunt,
+please see the Getting Started guide:
+
+http://gruntjs.com/getting-started
+
+>npm install
+npm WARN prefer global coffee-script@1.10.0 should be installed with -g
+
+...
+
+
+```
+
 > Previous steps regarding the *_package.json_* file, as well as the following ones about the *_gruntfile.js_*, are outlined in detail on [gruntjs.com](http://gruntjs.com/getting-started).
