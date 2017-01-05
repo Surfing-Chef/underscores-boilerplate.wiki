@@ -1,14 +1,14 @@
-### Mobile First Responsive Code
-#### Set Up Susy Defaults
+### Mobile First Responsive Code 
+#### Susy 1.0
 [Susy Info](http://susydocs.oddbird.net/en/latest/susyone/)
 
-- Create a partial called *_suzy.scss* in the *sass/layout* folder.  This is where the SCSS will set up the responsive framework for the site. Place the following code into the new file to establish the grid system for Susy:
+- Create a partial called *_susy.scss* in the *sass/layout* folder.  This is where the SCSS will set up the responsive framework for the site. Place the following code into the new file to establish the grid system for Susy:
 ```CSS
 // Susy Setup
 $total-columns: 12;
 $colummn-width: 4em;
 $gutter-width: 1em;
-$grid-paddding: $gutter-width;
+$grid-padding: $gutter-width;
 
 // set box-sizing for accurate layouts
 @include border-box-sizing;
