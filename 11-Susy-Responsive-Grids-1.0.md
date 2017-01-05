@@ -1,5 +1,5 @@
 ### Susy Responsive Grids 1.0 
-[Susy Info](http://susydocs.oddbird.net/en/latest/susyone/)
+> [Susy Info](http://susydocs.oddbird.net/en/latest/susyone/)
 
 - Create a partial called *_susy.scss* in the *sass/layout* folder.  This is where the SCSS will set up the responsive framework for the site. Place the following code into the new file to establish the grid system for Susy:
 ```CSS
