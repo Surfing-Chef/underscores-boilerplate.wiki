@@ -2,7 +2,7 @@
 **[Info: WordPress](https://wordpress.org/)**
 - Create *_underscores-dev_* folder and install fresh copy of WordPress.
 - Change timezone, set tagline etc on dashboard.
-- Download the latest [test data](https://wpcom-themes.svn.automattic.com/demo/theme-unit-test-data.xml). Or use [WP Test](https://github.com/poststatus/wptest). **At time of preparing this document *WP Test* had a path error in the xml causing media install issues.  There is a fix listed in the issues.**
+- Download the latest [test data](https://wpcom-themes.svn.automattic.com/demo/theme-unit-test-data.xml). Or use [WP Test](https://github.com/poststatus/wptest). **At time of preparing this document *WP Test* had a path error in the xml causing media install issues.  There is a [fix listed in the issues](https://github.com/poststatus/wptest/issues/55).**
 - Activate *_WordPress Import_*: `Tools > Import > WordPress > Install Now`.
 - Once installed, click `Run Imported > Choose File`.
 - Navigate to the downloaded *_theme-unit-test-data.xml_* and click `Upload file and import`.
