@@ -3,6 +3,10 @@
 
 - Create a new `.scss` file in the root of the `dev/sass` folder with a nested representation of your site's structure. SASS and Susy make it easy to nest styles in this fashion. An example:
 ```css
+/*--------------------------------------------------------------
+# Susy Grids
+--------------------------------------------------------------*/
+
 html {
   body {
     body>div {
