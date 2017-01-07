@@ -47,7 +47,8 @@ Done installing documentation for i18n, activesupport, builder, activemodel, are
 >gem update                      ## install Sass as well                               
 ```
 
-- Using bundler is a huge help: 
+- Using bundler is a huge help:
+ 
 > "Bundler provides a consistent environment for Ruby projects by tracking and installing the exact gems and versions that are needed.
 > Bundler is an exit from dependency hell, and ensures that the gems you need are present in development, staging, and production."  
 
@@ -56,5 +57,28 @@ Done installing documentation for i18n, activesupport, builder, activemodel, are
 ```
 - Navigate your terminal to the root directory of your project and create a Gemfile:
 ```console
+>bundle init
+```
+- Open the new Gemfile and define the specific Gems and versions to use for the project:
+```ruby
+# frozen_string_literal: true
+source "https://rubygems.org"
 
+gem 'compass','~>1.0.3'
+gem 'sass','~>3.4.23'
+gem 'susy','2.2.12'
+gem 'breakpoint','2.7.1'
+gem 'normalize','0.0.3'
+
+# gem "rails"
+```
+- Get appropriate gem metadata and versions:
+```console
+>bundle install
+Resolving dependencies...
+
+Bundle complete! 5 Gemfile dependencies, 21 gems now installed.
+Use `bundle show [gemname]` to see where a bundled gem is installed.
+
+>
 ```
