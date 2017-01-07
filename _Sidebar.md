@@ -22,3 +22,4 @@
 * [Initialize the Project](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Initialize-the-Project)
 * [Ruby](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Ruby)
 * [Create a Susy Project](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Create-a-Susy-Project)
+* [Understanding Underscores Folder Structure](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Understanding-Underscores-Folder-Structure)
