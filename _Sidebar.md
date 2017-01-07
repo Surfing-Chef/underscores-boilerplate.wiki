@@ -1,10 +1,9 @@
 [Home](https://github.com/Surfing-Chef/underscores-boilerplate/wiki) 
- 
-Surfing-Chef-2.0
 * [WordPress](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/WordPress)
 * [Underscores](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Underscores)
 * [Command Line](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Working-with-the-Command-Line)
 * [Git and GitHub](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Git-and-GitHub)
+Surfing-Chef-2.0
 * [The Tools](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/The-Tools)
  * [Node.js](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/The-Tools)
  * [Ruby](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/The-Tools)
