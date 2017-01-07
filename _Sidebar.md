@@ -1,4 +1,4 @@
-[Home](https://github.com/Surfing-Chef/underscores-boilerplate/wiki)  
+* [Home](https://github.com/Surfing-Chef/underscores-boilerplate/wiki)  
 * [WordPress](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/WordPress)
 * [Underscores](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Underscores)
 * [Command Line](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Working-with-the-Command-Line)
