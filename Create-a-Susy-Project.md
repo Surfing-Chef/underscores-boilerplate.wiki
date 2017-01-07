@@ -44,5 +44,53 @@ To import your new stylesheets add the following lines of HTML (or equivalent) t
 >
 ```
 
-- At this point the config.rb can be altered to suit any development folder structure.  I use a folder called _ for development files then write a compressed copy to the root directory at compile time:
+- At this point the config.rb can be altered to suit any development file/folder structure.  I use a folder called _ for development files then write a compressed copy to the root directory at compile time:
 
+```ruby
+# Development config
+
+require 'susy'
+require 'compass/import-once/activate'
+# Require any additional compass plugins here.
+
+
+# Set this to the root of your project when deployed:
+http_path = "/"
+css_dir = "_/stylesheets"
+sass_dir = "_/sass"
+#images_dir = "_/images"
+#javascripts_dir = "_/javascripts"
+
+output_style = :expanded
+line_comments = true
+
+project_type = :stand_alone
+preferred_syntax = :scss
+relative_assets = true
+
+# Calls config_prod.rb to create a compressed production version
+on_stylesheet_saved do
+  `compass compile -c config_prod.rb --force`
+end
+
+```
+- Note the call to config_prod.rb to compile the development SCSS to deployment CSS in the root.  Create a new file in the root of your project called config_prod.rb and it should contain the following, adjust paths according to your file structure:
+```ruby
+# Deployment config
+require 'susy'
+
+# Compass Configuration Properties
+http_path = '/'
+css_dir = '.'
+sass_dir = '_/sass'
+javascript_dir = '_/js'
+#images_dir = "_/images"
+#javascripts_dir = "_/javascripts"
+
+output_style = :compressed
+line_comments = false
+
+project_type = :stand_alone
+preferred_syntax = :scss
+relative_assets = true
+```
