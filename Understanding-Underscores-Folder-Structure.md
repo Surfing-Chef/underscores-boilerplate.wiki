@@ -19,4 +19,4 @@
      style.scss
 ```
 - The `config.rb` file will look at this structure and compile all the SCSS files in the Sass folder(s) based on nested imports.  So `style.scss` imports all the content from other SCSS files, some of which contain imports of their own. Sass then compiles it into CSS and sends it to the CSS folder.  The `config_prod.rb` will also compile in the same way, but send it to the root directory. 
-- At deployment time, only the development files need to be held back from the server - the *'\_ ' folder* and its contents as well as `config.rb` and its counterpart, `config_prod.rb`.  
+- At deployment time, only the development files need to be held back from the server - the *'\_' folder* and its contents as well as `config.rb` and its counterpart, `config_prod.rb`.  
