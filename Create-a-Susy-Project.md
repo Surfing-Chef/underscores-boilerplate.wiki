@@ -58,8 +58,8 @@ require 'compass/import-once/activate'
 http_path = "/"
 css_dir = "_/stylesheets"
 sass_dir = "_/sass"
-#images_dir = "_/images"
 #javascripts_dir = "_/javascripts"
+#images_dir = "_/images"
 
 output_style = :expanded
 line_comments = true
@@ -83,9 +83,8 @@ require 'susy'
 http_path = '/'
 css_dir = '.'
 sass_dir = '_/sass'
-javascript_dir = '_/js'
-#images_dir = "_/images"
-#javascripts_dir = "_/javascripts"
+#javascripts_dir = '_/js'
+#images_dir = '_/images'
 
 output_style = :compressed
 line_comments = false
