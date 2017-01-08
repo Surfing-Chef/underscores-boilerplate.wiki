@@ -1,6 +1,7 @@
 ###Create a Susy Project
 
-- Navigate your terminal to the root directory of your project and create a new Susy project
+- The *'sassified'* Underscores theme comes with a sass folder containing the various *SCSS* files uses to create the *CSS*.  Create a development folder called `_`, just an underscores symbol, and move the **_sass_** folder into it. (see [Understanding Underscores Folder Structure](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Understanding-Underscores-Folder-Structure)).  
+- Navigate your terminal to the root directory of your project and create a new **Susy** project:
 ```console
 >compass create ..\root\directory -r susy -u susy
 directory sass/
@@ -44,7 +45,8 @@ To import your new stylesheets add the following lines of HTML (or equivalent) t
 >
 ```
 
-- At this point the `config.rb` has been created.  It will communicate with your project, but only the auto created files.   I create a development folder called "_", the underscores symbol. (see [Understanding Underscores Folder Structure](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Understanding-Underscores-Folder-Structure)). So the `config.rb` gets altered to implement this 'rerouting'.  :
+- Compass creates two folders, ***sass*** and ***stylesheets***, as well as a sparkly new `config.rb` file.  Move `_grid.scss` from the new **_sass_** folder into the ***_/sass*** folder and delete the new ***sass*** and ***stylesheets*** folders.  
+- The new `config.rb` file will communicate with your project, but only with the auto-created files.  So it must be altered to implement the existing folder structure:
 ```ruby
 # Development config
 
@@ -73,7 +75,7 @@ on_stylesheet_saved do
 end
 
 ```
-- Note the call to config_prod.rb to compile the development SCSS to deployment CSS in the root.  Create a new file in the root of your project called config_prod.rb and it should contain the following, adjust paths according to your file structure:
+- Note the call to `config_prod.rb` to compile the development **SCSS** to deployment **CSS** in the root.  Create a new file in the root of your project called `config_prod.rb` and it should contain the following, adjust paths according to your file structure if different than above:
 ```ruby
 # Deployment config
 require 'susy'
@@ -92,4 +94,6 @@ project_type = :stand_alone
 preferred_syntax = :scss
 relative_assets = true
 ```
-First, `config.rb` will use the given parameters to process and compile the projects files, into the development file structure.  It will then call `config_prod.rb` to  write a compressed copy to the root directory or another specified  location the html with look.
+- To recap:
+ - `config.rb` will use the given parameters to process and compile the projects files, into the development file structure.  
+ - `config.rb` will then call `config_prod.rb` to write a compressed copy to the root directory (or another specified  location the html with look for it) using its own parameters.
