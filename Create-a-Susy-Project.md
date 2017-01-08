@@ -44,8 +44,7 @@ To import your new stylesheets add the following lines of HTML (or equivalent) t
 >
 ```
 
-- At this point the config.rb can be altered to suit any development file/folder structure.  I use a folder called _ for development files then write a compressed copy to the root directory at compile time:
-
+- At this point the `config.rb` has been created.  It will communicate with your project, but only the auto created files.   I create a development folder called "_", the underscores symbol. (see [Understanding Underscores Folder Structure](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Understanding-Underscores-Folder-Structure)). So the `config.rb` gets altered to implement this 'rerouting'.  :
 ```ruby
 # Development config
 
@@ -93,3 +92,4 @@ project_type = :stand_alone
 preferred_syntax = :scss
 relative_assets = true
 ```
+First, `config.rb` will use the given parameters to process and compile the projects files, into the development file structure.  It will then call `config_prod.rb` to  write a compressed copy to the root directory or another specified  location the html with look.
