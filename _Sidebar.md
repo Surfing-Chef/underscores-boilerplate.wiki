@@ -20,7 +20,7 @@
 
 [Surfing-Chef-3.0](https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-3.0)
 * [Initialize the Project](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Initialize-the-Project)
-* [Ruby](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Ruby)
+* [Ruby in Surfing-Chef-3.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Ruby-in-Surfing-Chef-3.0)
 * [Create a Susy Project](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Create-a-Susy-Project)
 * [Understanding Underscores' Folder Structure](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Understanding-Underscores'-Folder-Structure)
 * [SASS, Compass, SCSS and Susy](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Compass,-Sass-and-Susy)
