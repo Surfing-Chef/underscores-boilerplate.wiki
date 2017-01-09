@@ -22,29 +22,15 @@ Done installing documentation for rubygems-update after 38 seconds
                                  
 >gem update                                                     ## updates gems installed with Ruby
 ```
-- Next, install Compass, Sass and Susy:
+- Next, install Compass, Bourbon:
 ```console
 >gem install compass             ## install Sass as well
 
 Done installing documentation for sass, multi_json, compass-core, compass-import-once, chunky_png, rb-fsevent, ffi, rb-inotify, compass after 20 seconds
 9 gems installed
 
->gem install susy
-
-Done installing documentation for susy after 0 seconds
-1 gem installed
-
->gem install breakpoint
-
-Done installing documentation for sassy-maps, breakpoint after 0 seconds
-2 gems installed
-
->gem install normalize
-
-Done installing documentation for i18n, activesupport, builder, activemodel, arel, tzinfo, activerecord, normalize after 21 seconds
-8 gems installed
-
->gem update                      ## install Sass as well                               
+>gem install bourbon
+                               
 ```
 
 - Using bundler is a huge help:
