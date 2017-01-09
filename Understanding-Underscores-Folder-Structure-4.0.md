@@ -15,7 +15,7 @@
        >base
        >bourbon
        >neat
-         _dir_plugins.scss
+         _dir-plugins.scss
      >site
      >typography
      >variables-site
