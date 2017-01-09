@@ -11,6 +11,11 @@
      >mixins
      >modules
      >navigation
+     >plugins
+       >base
+       >bourbon
+       >neat
+         _dir_plugins.scss
      >site
      >typography
      >variables-site
