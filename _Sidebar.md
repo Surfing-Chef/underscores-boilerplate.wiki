@@ -28,4 +28,4 @@
 [Surfing-Chef-4.0](https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-4.0)
 * [Initialize the Project](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Initialize-the-Project-4.0)
 * [Bourbon, Neat, Bitters and Refills](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Bourbon,-Neat,-Bitters-and-Refills)
-* [Understanding Underscores' Folder Structure 4.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Understanding-Underscores'-Folder-Structure-4.0)
+* [Understanding Underscores' Folder Structure 4.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Understanding-Underscores-Folder-Structure-4.0)
