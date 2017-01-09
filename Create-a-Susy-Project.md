@@ -97,3 +97,8 @@ relative_assets = true
 - To recap:
  - `config.rb` will use the given parameters to process and compile the projects files, into the development file structure.  
  - `config.rb` will then call `config_prod.rb` to write a compressed copy to the root directory (or another specified  location the html with look for it) using its own parameters.
+- To start using your new workflow, head to the terminal, navigate to the project root directory where the `config.rb` exists and enter the following command:
+```console
+>bundle exec compass watch
+```
+- To keep things simple, this workflow omits the setting up of any live reloading scripts.
