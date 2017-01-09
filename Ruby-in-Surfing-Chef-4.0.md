@@ -22,49 +22,45 @@ Done installing documentation for rubygems-update after 38 seconds
                                  
 >gem update                                                     ## updates gems installed with Ruby
 ```
-- Next, install Compass, Bourbon:
+- Next, install Sass, Bourbon, Bitters and Neat:
 ```console
->gem install compass             ## install Sass as well
-
-Done installing documentation for sass, multi_json, compass-core, compass-import-once, chunky_png, rb-fsevent, ffi, rb-inotify, compass after 20 seconds
-9 gems installed
+>>gem install sass
+Successfully installed sass-3.4.23
+Parsing documentation for sass-3.4.23
+Done installing documentation for sass after 4 seconds
+1 gem installed
 
 >gem install bourbon
-                               
-```
+Fetching: thor-0.19.4.gem (100%)
+Successfully installed thor-0.19.4
+Fetching: bourbon-4.2.7.gem (100%)
+Successfully installed bourbon-4.2.7
+Parsing documentation for thor-0.19.4
+Installing ri documentation for thor-0.19.4
+Parsing documentation for bourbon-4.2.7
+Installing ri documentation for bourbon-4.2.7
+Done installing documentation for thor, bourbon after 2 seconds
+2 gems installed
 
-- Using bundler is a huge help:
- 
-> "Bundler provides a consistent environment for Ruby projects by tracking and installing the exact gems and versions that are needed.
-> Bundler is an exit from dependency hell, and ensures that the gems you need are present in development, staging, and production."  
+>gem install bitters
+Fetching: bourbon-5.0.0.beta.7.gem (100%)
+Successfully installed bourbon-5.0.0.beta.7
+Fetching: bitters-1.5.0.gem (100%)
+Successfully installed bitters-1.5.0
+Parsing documentation for bourbon-5.0.0.beta.7
+Installing ri documentation for bourbon-5.0.0.beta.7
+Parsing documentation for bitters-1.5.0
+Installing ri documentation for bitters-1.5.0
+Done installing documentation for bourbon, bitters after 0 seconds
+2 gems installed
 
-```console
->gem install bundler
-```
-- Navigate your terminal to the root directory of your project and create a Gemfile:
-```console
->bundle init
-```
-- Open the new Gemfile and define the specific Gems and versions to use for the project:
-```ruby
-# frozen_string_literal: true
-source "https://rubygems.org"
+>gem install neat
+Fetching: neat-1.8.0.gem (100%)
+Successfully installed neat-1.8.0
+Parsing documentation for neat-1.8.0
+Installing ri documentation for neat-1.8.0
+Done installing documentation for neat after 0 seconds
+1 gem installed
 
-gem 'compass','~>1.0.3'
-gem 'sass','~>3.4.23'
-gem 'susy','2.2.12'
-gem 'breakpoint','2.7.1'
-gem 'normalize','0.0.3'
-
-# gem "rails"
-```
-- Get appropriate gem metadata and versions:
-```console
->bundle install
-Resolving dependencies...
-
-Bundle complete! 5 Gemfile dependencies, 21 gems now installed.
-Use `bundle show [gemname]` to see where a bundled gem is installed.
-
->
+>                              
 ```
