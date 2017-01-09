@@ -1,5 +1,5 @@
 ###SASS, Compass, SCSS and Susy
-> The who and the what
+> The Who and the What
 
 ####[SASS](http://sass-lang.com/)
 SASS or Sass is an acronym for Syntactically Awesome Style Sheets.  Defined in [Sass's own documentation](http://sass-lang.com/documentation/file.SASS_REFERENCE.html): "Sass is an extension of CSS that adds power and elegance to the basic language. It allows you to use [variables](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#variables_), [nested rules](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#nested_rules), [mixins](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#mixins), [inline imports](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#import), and more, all with a fully CSS-compatible syntax. Sass helps keep large stylesheets well-organized, and get small stylesheets up and running quickly, particularly with the help of the [Compass style library](http://compass-style.org/).
@@ -15,7 +15,7 @@ Susy is a grid system, sometimes referred to as a framework.  Michelle Barker of
 
 
 
-####More Reading
+####More Reading Etc
 [susydocs](http://susydocs.oddbird.net/en/latest/#)
 [Differences between Compass and Sass](http://stackoverflow.com/questions/4107623/difference-between-compass-and-sass)
 [Chris Eppstein](http://chriseppstein.github.io/)
