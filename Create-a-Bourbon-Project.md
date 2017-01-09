@@ -37,3 +37,13 @@ Neat files installed to neat/
 --------------------------------------------------------------*/
 
 ```
+
+- Finally, navigate terminal to project root and run sass to watch and compile:
+```console
+project\root\directory>sass --watch sass/style.scss:style.css
+```
+
+- Or we can compress the CSS output:
+```console
+>different command to watch and compress
+```
