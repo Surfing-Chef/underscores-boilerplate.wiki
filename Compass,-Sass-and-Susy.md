@@ -10,12 +10,11 @@ Compass is a Stylesheet Authoring Environment that makes your website design sim
 ####SCSS
 SCSS stands for Sassy CSS.  As John W. Long of [thessasway.com](http://thesassway.com/) writes: "In version 3 of Sass, the SCSS (Sassy CSS) syntax was introduced as "the new main syntax" for Sass and builds on the existing syntax of CSS. It uses brackets and semi-colons just like CSS. It doesn't care about indentation levels or white-space. In fact, Sass's SCSS syntax is a superset of CSS – which means SCSS contains all the features of CSS, but has been expanded to include the features of Sass as well."
 
-####(Susy)
+####Susy
 Susy is a grid system, sometimes referred to as a framework.  Michelle Barker of [smashingmagazine.com](https://www.smashingmagazine.com/) explains Susy well: "Unlike more traditional frameworks, Susy doesn’t require you to add classes to your HTML elements. Susy is written entirely in your SCSS file by adding mixins and functions, using media queries to customize your layout at your own specified breakpoints. It enables you to keep content and style entirely separate — not essential all the time, but widely viewed as best practice."
 
-
-
 ####More Reading Etc
+[Tutorial](https://www.youtube.com/watch?v=JxWDzaxLODk)
 [susydocs](http://susydocs.oddbird.net/en/latest/#)
 [Differences between Compass and Sass](http://stackoverflow.com/questions/4107623/difference-between-compass-and-sass)
 [Chris Eppstein](http://chriseppstein.github.io/)
