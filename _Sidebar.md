@@ -26,4 +26,4 @@
 * [SASS, Compass, SCSS and Susy](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Compass,-Sass-and-Susy)
 
 [Surfing-Chef-4.0](https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-4.0)
-* [Initialize the Project](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Initialize-the-Project)
+* [Initialize the Project](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Initialize-the-Project-4.0)
