@@ -1,4 +1,4 @@
-# Underscores-Boilerplate-1.0
+# About 3.0
 > This is an outline for the creation of a WordPress theme based on the Underscores starter theme. The master branch is a basic theme, sass ready, with no specified workflow. Additional branches represent different workflows based on the Underscores starter theme.    
 The Surfing-Chef-2.0 branch is developed with a Grunt and Compass development workflow utilizing SASS to extend CSS and Susy to implement a mobile-first responsive framework.
 
