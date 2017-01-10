@@ -2,25 +2,12 @@
 - The Sass files are all located in the sass folder.  All development files are organized in the `_` folder. So the path to my sass files is `../_/sass/*/*.scss`.  Something like this:
 ```console
 >_
-  >css
-  >sass
-     >elements
-     >forms
-     >layout
-     >media
-     >mixins
-     >modules
-     >navigation
-     >plugins
-       >base
-       >bourbon
-       >neat
-         _dir-plugins.scss
-     >site
-     >typography
-     >variables-site
-     _normalize.scss
-     style.scss
+  >0-plugins
+  >1-base
+  >2-modules
+  >3-layouts
+  _normalize.scss
+  style.scss
 ```
 - The `config.rb` file will look at this structure and compile all the **scss** files contained in the **sass* folder as well as its subfolders, based on nested imports.  So `style.scss` imports all the content from other **scss** files, some of which contain imports of their own. It is then compiled into **CSS** and sent to the **CSS** folder.  The `config_prod.rb` will also compile in the same way, but send it to the root directory. 
 - At deployment time, only the development files need to be held back from the server:  the `_` folder,  its contents, as well as `config.rb` and its counterpart, `config_prod.rb`.  
