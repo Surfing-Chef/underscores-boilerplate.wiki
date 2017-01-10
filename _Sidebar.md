@@ -5,6 +5,7 @@
 * [Git and GitHub](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Git-and-GitHub)  
 
 [Surfing-Chef-4.0](https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-4.0)
+* [About 4.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/About-4.0)
 * [Initialize the Project](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Initialize-the-Project-4.0)
 * [Bourbon, Neat, Bitters and Refills](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Bourbon,-Neat,-Bitters-and-Refills)
 * [Ruby in Surfing-Chef-4.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Ruby-in-Surfing-Chef-4.0)
@@ -16,6 +17,7 @@
 * [Refills](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Refills)  
 
 [Surfing-Chef-3.0](https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-3.0)
+* [About 3.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/About-3.0)
 * [Initialize the Project](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Initialize-the-Project-3.0)
 * [SASS, Compass, SCSS and Susy](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Compass,-Sass-and-Susy)
 * [Ruby in Surfing-Chef-3.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Ruby-in-Surfing-Chef-3.0)
@@ -23,6 +25,7 @@
 * [Understanding Underscores' Folder Structure 3.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Understanding-Underscores'-Folder-Structure-3.0)
 
 [Surfing-Chef-2.0](https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-2.0)  
+* [About 2.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/About-2.0)
 * [The Tools](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/The-Tools)
  * [Node.js](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/The-Tools)
  * [Ruby](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/The-Tools)
