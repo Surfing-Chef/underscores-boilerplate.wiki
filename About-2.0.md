@@ -1,4 +1,4 @@
-# Underscores-Boilerplate-1.0
+# About 2.0
 > The Surfing-Chef-2.0 branch is developed with a Grunt and Compass development workflow utilizing SASS to extend CSS and Susy to implement a mobile-first responsive framework.
 
 This workflow is influenced by **[Lynda.com](https://www.lynda.com/)**, specifically **[WordPress: Developing with Sass and Grunt.js](https://www.lynda.com/Grunt-js-tutorials/WordPress-Developing-Sass-Grunt-js/372540-2.html)** and **[Responsive CSS with Sass and Compass](https://www.lynda.com/CSS-tutorials/Responsive-CSS-Sass-Compass/140777-2.html)**.  As with all projects outlined within this wiki, commence with a clean install of WordPress with the test-data imported as described in the first few sections: [WordPress](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/WordPress), [Underscores](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Underscores), [Working with the Command Line](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Working-with-the-Command-Line), [Git and GitHub](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Git-and-GitHub). 
