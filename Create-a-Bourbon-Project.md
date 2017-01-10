@@ -1,9 +1,18 @@
 ###Create a Bourbon Project
+####Setting up Bourbon, Bitters and Neat
 
-- The *'sassified'* Underscores theme comes with a sass folder containing the various *SCSS* files uses to create the *CSS*. 
-
-- Navigate to the **sass** folder called **plugins**.
-- Navigate the terminal path into the **modules** folder and install bourbon, bitters and neat:
+####Folders and File Structure
+- The *'sassified'* Underscores theme comes with a folder called `sass` in the root directory containing the various *SCSS* files uses to create the *CSS*. Some of the *SCSS* files and folders may come in handy, however for a clean slate in this 'tutorial', delete everything in the sass folder except for**`_normalize.scss`**.
+- Create a new folder called **`_`** (just an underscores symbol) with the following structure:
+```console
+>_
+  >0-plugins
+  >1-base
+  >2-modules
+  >3-layouts
+  _normalize.scss
+```
+- Navigate the terminal path into the **0-plugins** folder and install bourbon, bitters and neat:
 ```console
 >bourbon install
 Bourbon files installed to bourbon/
@@ -16,28 +25,78 @@ Neat files installed to neat/
 
 >
 ```
-- Create a new file in the **plugins** directory called **_dir-plugins.scss** and import the installed plugins:
+
+
+- Create a new file in the **0-plugins** directory called **_dir-plugins.scss** and import the installed plugins:
 ```css
 @import "bourbon/bourbon";
 @import "neat/neat";
 @import "base/base";      // bitters
 ```
 
-- Edit styles.scss to reflect the following:
-
+- Create a new **`styles.scss`** file in root of the **`_`** folder with the following markup (also from the [Gist](https://gist.github.com/Surfing-Chef/d829975e9411e6c121ce30ddab7e30d2)):
 ```css
-	## Galleries
---------------------------------------------------------------*/
-@import "variables-site/variables-site";
-@import "mixins/mixins-master";
-@import "plugins/dir-plugins";
+/*!
+Theme Name: Bourbon Boilerplate
+Theme URI: https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-4.0
+Author: Surfing Chef
+Author URI: http://surfing-chef@surfing-chef.com
+Description: A WordPress theme built using Sass, Bourbon, Bitters, Neat and Refills
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: bourbonboilerplate
+Tags:Wordpress, Sass, Bourbon, Bitters, Neat, Refills
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+
+Underscores Boilerplate is based on Underscores http://underscores.me/, (C) 2012-2016 Automattic, Inc.
+Underscores is distributed under the terms of the GNU GPL v2 or later.
+
+Normalizing styles have been helped along thanks to the fine work of
+Nicolas Gallagher and Jonathan Neal http://necolas.github.com/normalize.css/
+*/
+
+/*--------------------------------------------------------------
+>>> TABLE OF CONTENTS:
+----------------------------------------------------------------
+# Normalize
+# Plugins
 
 /*--------------------------------------------------------------
 # Normalize
 --------------------------------------------------------------*/
+@import "normalize";
+
+/*--------------------------------------------------------------
+# Plugins
+--------------------------------------------------------------*/
+@import "0-plugins/dir-plugins";
 
 ```
+- Add a *'directory scss'* file to each of the folders in the **`_`** folder. Structure:
+```console
+>_
+  >0-plugins
 
+  >1-base
+
+  >2-modules
+
+  >3-layouts
+
+  _normalize.scss
+```
+- And add imports to the style.scss:
+```css
+/*--------------------------------------------------------------
+# Plugins
+--------------------------------------------------------------*/
+@import "0-plugins/dir-plugins";
+@import "0-plugins/dir-plugins";
+
+```
+ 
 - Finally, navigate terminal to project root and run sass to watch and compile:
 ```console
 project\root\directory>sass --watch sass/style.scss:style.css
