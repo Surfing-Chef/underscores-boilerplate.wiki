@@ -103,13 +103,13 @@ Nicolas Gallagher and Jonathan Neal http://necolas.github.com/normalize.css/
 @import "3-layouts/dir-layouts";
 
 ```
- 
+
 - Finally, navigate terminal to project root and run sass to watch and compile:
 ```console
-project\root\directory>sass --watch sass/style.scss:style.css
+project\root\directory>sass --watch sass/style.scss:style.css --style nested
 ```
-
-- Or we can compress the CSS output:
+- Using the [`--style nested`](http://www.sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style) command creates a stylesheet whose structure is easy to interpret.  Or we can compress the CSS output:
 ```console
 >different command to watch and compress
 ```
+- Compressing just before deploying to a live environment can be useful to trace **CSS** issues, especially larger projects.
