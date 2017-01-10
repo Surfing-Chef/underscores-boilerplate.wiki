@@ -93,7 +93,9 @@ Nicolas Gallagher and Jonathan Neal http://necolas.github.com/normalize.css/
 # Plugins
 --------------------------------------------------------------*/
 @import "0-plugins/dir-plugins";
-@import "0-plugins/dir-plugins";
+@import "1-base/dir-base";
+@import "2-modules/dir-modules";
+@import "3-layouts/dir-layouts";
 
 ```
  
