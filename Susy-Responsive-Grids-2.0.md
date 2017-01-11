@@ -1,2 +1,0 @@
-### Susy Responsive Grids 2.0
-> This [video link](https://www.youtube.com/playlist?list=PLLnpHn493BHF-TxB5PqpKfJ_XjTwP5utB) is a great way to get familiar with the **_Susy_** grid framework.  There was an issue with the **_Sass Breakpoint_** install that may have been specific to my machine.  The most current solution I was able to find is listed in the outline below. Although not very flexible, the solution itself works.  Perhaps someone will post a better solution at some point, or at least shed some light it.
