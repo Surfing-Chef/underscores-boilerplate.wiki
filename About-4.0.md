@@ -10,7 +10,7 @@ or
 
 ####Bookmarks
 [Video Tutorial](https://www.youtube.com/watch?v=8ItNE_DX6Cc&t=18s)  
-[bourbon](http://bourbon.io/)  
-[neat](http://neat.bourbon.io/)  
-[bitters](http://bitters.bourbon.io/)  
-[refills](http://refills.bourbon.io/)  
+[bourbon.io](http://bourbon.io/)  
+[neat.bourbon.io](http://neat.bourbon.io/)  
+[bitters.bourbon.io](http://bitters.bourbon.io/)  
+[refills.bourbon.io](http://refills.bourbon.io/)  
