@@ -1,5 +1,5 @@
 # About 4.0
-> This is an outline for the creation of a WordPress theme created with Bourbon, Bitters, Neat and Refills. Unlike the other workflows in this repository, this one veers away from the Underscores theme. Previous branches do still represent different workflows based on the Underscores starter theme.
+> This is an outline for the creation of a WordPress theme created with Bourbon, Bitters, Neat and Refills. Unlike the other workflows in this repository, 4.0 veers away from the Underscores theme. Previous branches still represent different workflows based on the Underscores starter theme.
   
 ####The Surfing-Chef-4.0 branch builds a workflow that implements Bourbon, Neat, Bitter and Refills  
 
