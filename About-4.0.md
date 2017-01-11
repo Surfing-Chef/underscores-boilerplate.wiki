@@ -8,7 +8,7 @@ or
 - You can grab the master from [this repository](https://github.com/Surfing-Chef/underscores-boilerplate) if starting a new project.
 - Ensure your system has a good install of Ruby. I uninstalled and did a fresh install when writing the section in this wiki, [Ruby in Surfing-Chef-3.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Ruby-in-Surfing-Chef-3.0).
 
-####Bookmarks
+####Bookmarks:
 [Video Tutorial](https://www.youtube.com/watch?v=8ItNE_DX6Cc&t=18s)  
 [bourbon.io](http://bourbon.io/)  
 [neat.bourbon.io](http://neat.bourbon.io/)  
