@@ -7,7 +7,9 @@
 - Use the steps outlined above - WordPress, Underscores, Command Line, Git and GitHub
 or
 - You can grab the master from this repository if starting a new project.
-- Ensure your system has a good install of Ruby. I uninstalled and did a fresh install when writing the section in this wiki, Ruby in Surfing-Chef-3.0.  
+
+####The What and the How
+- [Bower](https://bower.io/) is going to manage the front-end dependencies of the projects 
 
 ####Bookmarks:
 [Video Tutorial](https://www.youtube.com/watch?v=Oehs2H95a6E)
