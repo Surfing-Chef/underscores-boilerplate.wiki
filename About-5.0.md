@@ -8,9 +8,6 @@
 or
 - You can grab the master from this repository if starting a new project.
 
-####The What and the How
-- [Bower](https://bower.io/) is going to manage the front-end dependencies of the projects 
-
 #### Getting Ready:  *_Node.js & NPM_*
 - Check if **Node** and **NPM** are installed:
 ```console
