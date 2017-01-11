@@ -24,7 +24,7 @@
 
 [Surfing-Chef-2.0](https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-2.0)  
 * [About 2.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/About-2.0)
-* [The Tools](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/The-Tools): Node.js, Ruby, Compass, Grunt
+* [The Tools: Node.js, Ruby, Compass, Grunt](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/The-Tools)
 * [Creating package.json](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/package.json)
 * [Creating grunt.js](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/grunt.js)
 * [Automation](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Automation)
