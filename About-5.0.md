@@ -1,9 +1,9 @@
 #About 5.0
-> A brief description of Surfing-Chef-5.0 which outlines a gulp workflow
+> A detailed description of Surfing-Chef-5.0 which outlines a Gulp workflow or build-system while comparing it to Grunt.
 
 > Build System: a collection of tasks, or task runners, that automate repetitive work.
 
-Main Components of a Front-End Workflow:
+##Main Components of a Front-End Workflow:
 - Package Managers automate package managers and libraries used in the development environment - installation, upgrading, removal, dependencies  
   - Bower, NPM
 - Preprocessors add additional features and an optimized syntax that compile into its native language
@@ -43,8 +43,7 @@ gulp.task('default', ['scripts', 'watch']);
 |   |  code over configuration | relies on a lot of configuration, verbose syntax  |
 | Speed  | faster  | possibly slower  |
 |   |  uses streams | writes to temp files  |
- 
-Another paragragh.
+
 
 [Video Tutorial](https://www.youtube.com/watch?v=LmdT2zhFmn4)
 
