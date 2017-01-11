@@ -1,7 +1,5 @@
 # About 3.0
-> This is an outline for the creation of a WordPress theme based on the Underscores starter theme. The master branch is a basic theme, sass ready, with no specified workflow. Additional branches represent different workflows based on the Underscores starter theme.
-  
-####The Surfing-Chef-3.0 branch builds a workflow that implements Compass, Sass and Susy.  
+> The Surfing-Chef-3.0 branch builds a workflow that implements Compass, Sass and Susy. The SCSS files and folders are compiled into CSS using Compass and Sass, while the Susy plugin supplies a grid structure for the layout. 
 
 - Use the steps outlined above - WordPress, Underscores, Command Line, Git and GitHub  
 or  
