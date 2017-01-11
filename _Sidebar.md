@@ -3,7 +3,7 @@
 * [Underscores](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Underscores)
 * [Command Line](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Working-with-the-Command-Line)
 * [Git and GitHub](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Git-and-GitHub)  
-* [About Build Systems](About Build Systems) 
+* [Build Systems](About Build Systems) 
 
 [Surfing-Chef-5.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/About-5.0)  
 * [About 5.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/About-5.0)  
