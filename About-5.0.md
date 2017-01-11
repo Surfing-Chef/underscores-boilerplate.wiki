@@ -36,9 +36,15 @@ gulp.task('default', ['scripts', 'watch']);
 - Command to run named tasks: `gulp <task name>`
 - Command to run default task: `gulp`
 
+###Gulp vs Grunt
+|   | Gulp  | Grunt  |
+|---|---|---|---|---|
+| Learning Curve  | easier to learn and maintain  | steeper learning curve  |
+|   |  code over configuration | relies on a lot of configuration, verbose syntax  |
+| Speed  | faster  | possibly slower  |
+|   |  uses streams | writes to temp files  |
  
 Another paragragh.
 
-[Video Tutorial](https://www.youtube.com/watch?v=LmdT2zhFmn4)
 [Video Tutorial](https://www.youtube.com/watch?v=LmdT2zhFmn4)
 
