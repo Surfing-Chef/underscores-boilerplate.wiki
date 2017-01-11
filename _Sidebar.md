@@ -7,7 +7,7 @@
 
 [Surfing-Chef-5.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/About-5.0)  
 * [About 5.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/About-5.0)
-* [Install Bower](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Bower-Install-and-Configuration)  
+* [Bower Install and Configuration](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Bower-Install-and-Configuration)  
 * [Structure of a Gulp File](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Structure-of-a-Gulp-File)
 
 [Surfing-Chef-4.0](https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-4.0)
