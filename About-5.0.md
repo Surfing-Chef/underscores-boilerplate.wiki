@@ -35,12 +35,6 @@ ruby 2.3.3p222 (2016-11-21 revision 56859) [x64-mingw32]
 ```
 
 - Download and install [Node.js](https://nodejs.org/en/) and/or [Ruby](https://rubyinstaller.org/) if necessary.  
-
-- Install compass:
-```console
->gem install compass
-```
-
 ####Bookmarks:
 [Video Tutorial](https://www.youtube.com/watch?v=Oehs2H95a6E)
 
