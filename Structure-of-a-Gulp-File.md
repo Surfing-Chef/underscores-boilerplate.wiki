@@ -1,4 +1,11 @@
 #Structure of a Gulp File:
+A gulpfile can broken down into 4 components, 2 of which are optional  
+  1. Required Modules  
+  2. Named Tasks  
+  3. Watch Task *(optional)*  
+  4. Default Task *(optional)*  
+
+An example gulpfile.js:
 ```javascript
 // Required Modules - declare required dependencies
 var gulp = require('gulp');
@@ -18,5 +25,5 @@ gulp.task('watch', function(){
 gulp.task('default', ['scripts', 'watch']);
 
 ```
-- Command to run named tasks: `gulp <task name>`
-- Command to run default task: `gulp`
+- Command to run named tasks: `>gulp <task name>`
+- Command to run default task: `>gulp`
