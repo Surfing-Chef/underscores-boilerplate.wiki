@@ -1,4 +1,5 @@
 #Gulp Install and Configuration
+> **Gulp** is the ***streaming build system***.
 
 - Check if **Gulp** is installed globally:
 ```console
