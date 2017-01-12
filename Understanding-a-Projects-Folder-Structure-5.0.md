@@ -3,7 +3,6 @@
 ```console
 <..>
     <_>
-        <bower_components>
         <css>
         <fonts>
         <images>
@@ -14,7 +13,6 @@
             <subfolders>
             _normalize.scss
             _style.scss
-        bower.json
     <Other>
     <WordPress>
     <Folders>
