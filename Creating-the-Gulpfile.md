@@ -95,15 +95,16 @@ gulp.task('default', ['scripts', 'compass', 'html', 'php', 'browser-sync', 'watc
 
  
 ####Glob Reference Links
-> **[A Glob](https://en.wikipedia.org/wiki/Glob_(programming))** is a way of ***matching patterns using wildcard characters***.
+A **[Glob](https://en.wikipedia.org/wiki/Glob_(programming))** is a way of ***matching patterns using wildcard characters***.  
+
 https://github.com/isaacs/node-glob  
 https://github.com/isaacs/minimatch  
 http://www.smashingmagazine.com/2014/06/11/building-with-gulp/
 
 ####browsersync
-[browsersync.io](https://browsersync.io/)
+[browsersync.io](https://browsersync.io/)  
 [browsersync.io/docs/gulp](https://browsersync.io/docs/gulp
-)
+)  
 [Using PHP and browserSync](https://fettblog.eu/php-browsersync-grunt-gulp/)
 
 ####Tutorial Link
