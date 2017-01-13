@@ -22,7 +22,6 @@ This installs the plugins to the project file and includes them in the package.j
 - Now installed, the gulpfile will put the installed plugins to work:
 ```javascript
 // REQUIRED
-// REQUIRED
 var gulp = require('gulp'),
     uglify = require('gulp-uglify'),
     compass = require('gulp-compass'),
@@ -92,7 +91,8 @@ gulp.task('watch', function(){
 // Default Task - runs specified tasks asynchronously
 gulp.task('default', ['scripts', 'compass', 'html', 'php', 'browser-sync', 'watch']);
 ```
-
+Because WordPress themes - like Underscores - uses **PHP** to generate most **HTML**, there are a few extra named tasks required for the proper reload and ***browsersync*** to function.  The **gulpfile** detailed above includes these tasks.  The tutorial in the [Tutorial Link](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Creating-the-Gulpfile#Tutorial) below below outlines the non-php version. 
+ 
  
 ####Glob Reference Links
 A **[Glob](https://en.wikipedia.org/wiki/Glob_(programming))** is a way of ***matching patterns using wildcard characters***.  
@@ -107,5 +107,5 @@ http://www.smashingmagazine.com/2014/06/11/building-with-gulp/
 )  
 [Using PHP and browserSync](https://fettblog.eu/php-browsersync-grunt-gulp/)
 
-####Tutorial Link
+####Tutorial
 https://www.youtube.com/watch?v=jgcfEhiCkG4&list=PLv1YUP7gO_viROuRcGsDCNM-FUVgMYb_G&index=3
