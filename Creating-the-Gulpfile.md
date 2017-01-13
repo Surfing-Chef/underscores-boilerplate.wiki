@@ -42,8 +42,7 @@ gulp.task('compass', function(){
   .pipe(compass({
     config_file: './config.rb',
     css: '_/css',
-    sass: '_/sass',
-    require: ['susy']
+    sass: '_/sass'
   }))
     .pipe(gulp.dest('_/css/'));
 });
