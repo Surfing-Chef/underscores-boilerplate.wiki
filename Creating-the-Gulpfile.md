@@ -1,4 +1,5 @@
 #Creating the Gulpfile
+> Pluginsare installed
 > **gulp-plumber** will ***prevent pipes from breaking*** caused by errors from gulp plugins.  
 **gulp-uglify** will ***minify js files***.  
 **gulp-rename** will ***rename js files***.   
@@ -8,9 +9,9 @@
 **gulp-browser-sync** will add live ***CSS reload and browser syncing***.  
 A **[Glob](https://en.wikipedia.org/wiki/Glob_(programming))** is a way of ***matching patterns using wildcard characters***. 
 
-- Install the plugins:
+- Install the plugins to the project file and include them in the package.json:
 ```console
->npm install gulp-plumber gulp-uglify gulp-rename gulp-compass gulp-autoprefixer del gulp-browser-sync
+>npm install gulp-plumber gulp-uglify gulp-rename gulp-compass gulp-autoprefixer del gulp-browser-sync --save-dev
 ``` 
 ####Glob Reference Links
 https://github.com/isaacs/node-glob  
