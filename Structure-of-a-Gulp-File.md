@@ -1,4 +1,6 @@
-#Structure of a Gulp File:
+#Structure of a Gulp File
+> The gulpfile.js stores all Gulp configurations  
+
 A gulpfile can broken down into 4 components, 2 of which are optional  
   1. Required Modules  
   2. Named Tasks  
