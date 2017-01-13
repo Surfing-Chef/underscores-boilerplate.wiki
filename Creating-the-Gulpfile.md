@@ -11,6 +11,7 @@
 | ***gulp-autoprefixer***|prefix CSS|
 | ***del***|delete files and folders using globs|
 | ***gulp-browser-sync***|add live ***CSS reload and browser syncing|
+| ***gulp-connect-php***|opens up a PHP server running on localhost|
   
 - Navigate to the project folder root and enter the following command:
 ```console
@@ -21,40 +22,75 @@ This installs the plugins to the project file and includes them in the package.j
 - Now installed, the gulpfile will put the installed plugins to work:
 ```javascript
 // REQUIRED
+// REQUIRED
 var gulp = require('gulp'),
     uglify = require('gulp-uglify'),
     compass = require('gulp-compass'),
+    browserSync = require('browser-sync'),
+    reload = browserSync.reload,
+    php = require('gulp-connect-php'),
+    plumber = require('gulp-plumber'),
+    autoprefixer = require('gulp-autoprefixer'),
     rename = require('gulp-rename');
 
 // NAMED TASKS
-// Scripts Task
-gulp.task('scripts', function(){  // task called 'scripts'
-  gulp.src(['_/js/**/*.js', '!_/js/**/*.min.js'])
+// Scripts Task - tasks related to js
+gulp.task('scripts', function(){
+  gulp.src(['dev/js/**/*.js', '!dev/js/**/*.min.js'])
+  .pipe(plumber())
   .pipe(rename({suffix:'.min'}))
   .pipe(uglify())
-  .pipe(gulp.dest('_/js'));
+  .pipe(gulp.dest('dev/js'))
+  .pipe(reload({stream: true}));
 
 });
 
-// Compass/Sass Tasks - watch files and folders for changes
+// Compass/Sass Tasks - tasks related to sc scss and css
 gulp.task('compass', function(){
-  gulp.src('_/sass/**/*.scss')
+  gulp.src('dev/sass/**/*.scss')
+  .pipe(plumber())
   .pipe(compass({
-    config_file: './config.rb',
-    css: '_/css',
-    sass: '_/sass'
+    config_file: 'config.rb',
+    css: 'dev/css',
+    sass: 'dev/sass'
   }))
-    .pipe(gulp.dest('_/css/'));
+    .pipe(autoprefixer('last 2 versions'))
+    .pipe(gulp.dest('dev/css/'))
+    .pipe(reload({stream: true}));
+});
+
+// PHP Tasks - tasks related to php
+gulp.task('php', function(){
+  php.server({
+    base: './',
+    port: 8010,
+    keepalive: true
+  });
+});
+
+// HTML Tasks - tasks related to html
+gulp.task('html', function(){
+  gulp.src('./')
+  .pipe(reload({stream: true}));
+});
+
+// Browser-Sync Tasks - tasks related to browser-sync
+gulp.task('browser-sync', function(){
+  browserSync({
+    proxy: 'http://localhost/underscores-dev/',
+    files: ['**/*.php']
+  });
 });
 
 // Watch Task - watch files and folders for changes
 gulp.task('watch', function(){
-  gulp.watch('_/js/**/*.js', ['scripts']);
-  gulp.watch('_/sass/**/*.scss', ['compass']);
+  gulp.watch('dev/js/**/*.js', ['scripts']);
+  gulp.watch('dev/sass/**/*.scss', ['compass']);
+  gulp.watch('**/*.php', ['php']);
 });
 
 // Default Task - runs specified tasks asynchronously
-gulp.task('default', ['scripts', 'compass', 'watch']);
+gulp.task('default', ['scripts', 'compass', 'html', 'php', 'browser-sync', 'watch']);
 ```
 
  
@@ -64,5 +100,9 @@ https://github.com/isaacs/node-glob
 https://github.com/isaacs/minimatch  
 http://www.smashingmagazine.com/2014/06/11/building-with-gulp/
 
-###Tutorial Link
+####browsersync
+[browsersync.io](https://browsersync.io/)  
+[Using PHP and browserSync](https://fettblog.eu/php-browsersync-grunt-gulp/)
+
+####Tutorial Link
 https://www.youtube.com/watch?v=jgcfEhiCkG4&list=PLv1YUP7gO_viROuRcGsDCNM-FUVgMYb_G&index=3
