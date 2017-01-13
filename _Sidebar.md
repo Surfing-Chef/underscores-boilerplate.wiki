@@ -9,7 +9,8 @@
 * [About 5.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/About-5.0)
 * [Gulp Install and Configuration](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Gulp-Install-and-Configuration)
 * [Structure of a Gulp File](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Structure-of-a-Gulp-File)
-* [Creating gulpfile.js](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Creating-the-Gulpfile)  
+* [Creating gulpfile.js](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Creating-the-Gulpfile) 
+* [Importing Susy and Breakpoint](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Importing-Susy-and-Breakpoint) 
 * [Understanding a Projects Folder Structure 5.0](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Understanding-a-Projects-Folder-Structure-5.0)
 
 [Surfing-Chef-4.0](https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-4.0)
