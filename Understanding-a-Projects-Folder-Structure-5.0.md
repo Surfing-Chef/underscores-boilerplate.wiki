@@ -18,6 +18,7 @@
     <Folders>
     .gitignore
     config.rb
+    config_prod.rb
     style.css
 >
 
