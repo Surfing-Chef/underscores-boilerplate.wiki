@@ -91,7 +91,7 @@ gulp.task('watch', function(){
 // Default Task - runs specified tasks asynchronously
 gulp.task('default', ['scripts', 'compass', 'html', 'php', 'browser-sync', 'watch']);
 ```
-Because WordPress themes - like Underscores - uses **PHP** to generate most **HTML**, there are a few extra named tasks required for the proper reload and ***browsersync*** to function.  The **gulpfile** detailed above includes these tasks.  The tutorial in the [Tutorial Link](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Creating-the-Gulpfile) below below outlines the non-php version. 
+Because WordPress themes - like Underscores - uses **PHP** to generate most **HTML**, there are a few extra named tasks required for the proper reload and ***browsersync*** to function.  The **gulpfile** detailed above includes these tasks.  The [Tutorial Link](https://github.com/Surfing-Chef/underscores-boilerplate/wiki/Creating-the-Gulpfile) below outlines a non-php version, starting at about 23:50. 
  
  
 ####Glob Reference Links
