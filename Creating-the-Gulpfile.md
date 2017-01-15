@@ -15,7 +15,7 @@
   
 - Navigate to the project folder root and enter the following command:
 ```console
->npm install gulp-plumber gulp-uglify gulp-rename gulp-compass gulp-autoprefixer del gulp-browser-sync gulp-connect-php --save-dev
+>npm install gulp-plumber gulp-uglify gulp-rename gulp-compass gulp-autoprefixer del browser-sync gulp-connect-php --save-dev
 ``` 
 This installs the plugins to the project file and includes them in the package.json.  
 
